@@ -22,7 +22,8 @@ central idea: the workspace is the harness. The robot takes joint commands only,
 tools that it can read and change. Our workspace also follows the layout of its ARX_X5 workspace: one file
 for each tool, `robot_config/`, `perception/`, skills, frozen camera images and a call history. We did not
 copy its code. That code is for a different arm (the ARX X5, two arms with six joints) and for a simulator
-evaluator. All the code in this repository is written for the ElRobot and the SO-101 on real hardware.
+evaluator. All the code in this repository is written for the ElRobot and the SO-101 on real hardware. The
+paper is cited [at the end](#citation).
 
 ## Contents
 
@@ -545,3 +546,20 @@ uv run --with pytest pytest tests -q                       # simulator tests, ap
 | How does an agent operate the arm? | `workspace/AGENTS.md`, `workspace/skills/` |
 | Current state and next steps | `docs/HANDOFF.md`, `docs/PLAN.md` |
 | History | `docs/CHANGELOG.md` |
+
+## Citation
+
+The workspace design follows RoboHarness. If you build on this repository, cite their paper:
+
+```bibtex
+@misc{qu2026roboharness,
+  title         = {RoboHarness: A Simple Harness Outperforms VLA and World Action Models},
+  author        = {Bince Qu and Wei Chen and Bo Zhang},
+  year          = {2026},
+  eprint        = {2610.14018},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  doi           = {10.48550/arXiv.2610.14018},
+  url           = {https://arxiv.org/abs/2610.14018}
+}
+```
